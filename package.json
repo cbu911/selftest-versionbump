@@ -1,0 +1,21 @@
+{
+  "name": "selftest-versionbump",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Throwaway target for IT department builder skill self-test.",
+  "main": "dist/index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "lint": "eslint 'src/**/*.ts'",
+    "test": "node --test --import tsx src/index.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}
